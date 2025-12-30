@@ -1,0 +1,156 @@
+:root{
+  --primary:#0f766e;
+  --primary-dark:#115e59;
+  --bg:#f8faf9;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#475569;
+  --border:#e5e7eb;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 64px;
+  background:white;
+  border-bottom:1px solid var(--border);
+}
+
+.logo{
+  font-size:20px;
+  font-weight:600;
+  color:var(--primary);
+}
+
+.nav a{
+  margin:0 16px;
+  text-decoration:none;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.actions{
+  display:flex;
+  gap:14px;
+}
+
+.btn{
+  padding:10px 20px;
+  border-radius:10px;
+  border:none;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.btn-primary{
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+  color:white;
+}
+
+.btn-outline{
+  background:white;
+  border:1px solid var(--border);
+}
+
+/* SECTIONS */
+.section{
+  padding:90px 64px;
+  text-align:center;
+}
+
+.section h1{
+  font-size:40px;
+  margin-bottom:12px;
+}
+
+.section p{
+  color:var(--muted);
+  font-size:17px;
+  max-width:640px;
+  margin:0 auto;
+}
+
+/* HERO */
+.hero{
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+.hero img{
+  width:100%;
+  border-radius:18px;
+  box-shadow:0 30px 60px rgba(0,0,0,0.12);
+}
+
+/* GRID & CARDS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  margin-top:50px;
+}
+
+.card{
+  background:var(--card);
+  padding:32px;
+  border-radius:18px;
+  box-shadow:0 16px 35px rgba(0,0,0,0.07);
+  text-align:left;
+}
+
+.card img{
+  width:70px;
+  margin-bottom:18px;
+}
+
+.card h3{
+  margin-bottom:8px;
+}
+
+.card p{
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* FORMS */
+.form-box{
+  background:white;
+  max-width:420px;
+  margin:40px auto;
+  padding:36px;
+  border-radius:18px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+.form-box input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid var(--border);
+}
+
+/* FOOTER */
+.footer{
+  padding:24px;
+  text-align:center;
+  background:white;
+  border-top:1px solid var(--border);
+  color:var(--muted);
+}
